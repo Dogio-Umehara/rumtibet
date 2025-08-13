@@ -1,0 +1,220 @@
+:root{
+    --bacground-color:#ffff;
+    --text-color:#A29FA4;
+    --buton-color:#1A3E3E;
+    --black-text-color:#18121E;
+    --title-description-color: #F2BE22;
+    --card-text-color:#FDFDFD; 
+
+    --title-color: 32px;
+
+    --container-wight:1920px;
+    --container-height:6009px;
+    --container-padding:20px;
+
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+    border: none;
+}
+
+
+
+.container{
+    width:var(--container-wight);
+   
+}
+
+header{
+    position: relative;
+    height: 100vh;
+}
+.main-banner {
+    width: 1920px;
+    height: 985px; 
+    position: relative;
+    overflow: hidden;
+   
+}
+
+.main-banner img {
+    object-fit: cover;
+    display: block;
+}
+
+
+.banner-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    z-index: 2;
+    width: 80%;
+}
+
+.banner-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.banner-content p {
+    font-size: 24px;
+    margin-bottom: 40px;
+}
+
+.header-button{
+    background-color: var(--buton-color);
+    color: var(--card-text-color);
+    padding: 12px 24px;
+}
+
+
+
+nav.container {
+    position: absolute;
+    top: 20px;
+    left: 0;
+    right: 0;
+    z-index: 3;
+    margin-bottom: 467px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+}
+
+.header-menu {
+    display: flex;
+    gap: 30px;
+}
+
+.header-menu a {
+    color: var(--card-text-color);
+    font-weight: bold;
+}
+
+
+.main-banner img {
+    width: 100%;
+    object-fit: cover;
+    z-index: 1;
+    
+}
+
+.nav.container {
+    position: relative;
+    z-index: 2;
+}
+
+header {
+    position: relative;
+}
+
+.header-menu{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    font-size: 18px;
+}
+
+main{
+    margin-top: 100px;
+    background-color: white;
+}
+
+
+.hike-title h2{
+    color: var(--title-description-color);
+    margin-bottom: 8px;
+}
+
+.hike-title h1{
+    margin-bottom: 40px;
+}
+
+.hike-description{
+    color: var(--black-text-color);
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.about-hike{
+    margin-left: 600px;
+}
+
+
+.search-block {
+    background-color: rgba(255, 255, 255, 0.1);
+    display: flex;
+    border-radius: 10px;
+    padding-left: 43px;
+    margin: 0 auto;
+    margin-top: 41px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 1180px;
+    height: 161px;
+}
+
+.search-fields {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.field-group {
+    flex: 1;
+}
+
+input[type="text"] {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid white;
+    border-radius: 6px;
+    background-color: transparent;
+    font-size: 18px;
+    box-sizing: border-box;
+    outline: none;
+    box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.9);
+}
+
+input[type="text"]::placeholder {
+    color: #fff9f9;
+    opacity: 0.8;
+}
+
+.field-hint {
+    font-size: 12px;
+    color:var(--card-text-color);
+    margin-top: 5px;
+    padding-left: 5px;
+}
+
+.search-button {
+    padding: 16 36px;
+    background-color: white;
+    color:var(--buton-color);
+    margin-left: 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 213px;
+    height: 52px;
+    transition: background-color 0.3s;
+}
+
+.search-button:hover {
+    background-color: #f0f0f0;
+}
+ 
